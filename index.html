@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Divya Pandit | Digital Transformation, BPM & Process Mining Leader</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Portfolio, cover story and resume of Divya Pandit – Strategic Digital Transformation, BPM & Process Mining leader."
+  />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #020617;
+      --bg-alt: #020617;
+      --card: #020617;
+      --accent: #38bdf8;
+      --accent-2: #a855f7;
+      --accent-soft: rgba(56, 189, 248, 0.1);
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --border: #1f2937;
+      --radius-lg: 20px;
+      --radius-pill: 999px;
+      --shadow-soft: 0 20px 50px rgba(15, 23, 42, 0.9);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at top, #0b1120 0, #020617 45%, #000 100%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 16px 60px;
+    }
+
+    /* HEADER / NAV */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 32px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      background: linear-gradient(to bottom, rgba(2, 6, 23, 0.94), transparent);
+      padding-bottom: 10px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-name {
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .brand-role {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    nav {
+      display: flex;
+      gap: 18px;
+      font-size: 0.9rem;
+    }
+
+    nav a {
+      position: relative;
+      padding-bottom: 4px;
+      color: var(--muted);
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      border-radius: var(--radius-pill);
+      transition: width 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    nav a.active::after,
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* HERO / COVER STORY */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      gap: 32px;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    .hero-left,
+    .hero-right {
+      min-width: 0;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.9);
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 4.2vw, 2.9rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+    }
+
+    .hero-title span {
+      background: linear-gradient(120deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-tagline {
+      font-size: 0.98rem;
+      color: var(--muted);
+      max-width: 42rem;
+      margin-bottom: 14px;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 18px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .hero-highlights span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-highlights strong {
+      color: var(--text);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      font-size: 0.9rem;
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      border: 1px solid transparent;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: none;
+      color: inherit;
+      transition:
+        transform 0.12s ease,
+        box-shadow 0.12s ease,
+        background 0.12s ease,
+        border-color 0.12s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: white;
+      box-shadow: 0 12px 35px rgba(56, 189, 248, 0.45);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 50px rgba(56, 189, 248, 0.55);
+    }
+
+    .btn-ghost {
+      border-color: rgba(148, 163, 184, 0.6);
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--muted);
+    }
+
+    .btn-ghost:hover {
+      border-color: rgba(248, 250, 252, 0.8);
+      color: var(--text);
+    }
+
+    .hero-right {
+      justify-self: center;
+    }
+
+    .profile-card {
+      width: 260px;
+      border-radius: 26px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: radial-gradient(circle at top left, #1e293b, #020617);
+      box-shadow: var(--shadow-soft);
+      padding: 16px 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .profile-avatar {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 22px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      font-weight: 600;
+      color: #020617;
+      overflow: hidden;
+    }
+
+    .profile-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.82rem;
+    }
+
+    .profile-meta .name {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .profile-meta .role {
+      color: var(--muted);
+    }
+
+    .profile-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .tag-chip {
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      font-size: 0.7rem;
+      color: var(--muted);
+    }
+
+    /* SECTIONS */
+    section {
+      margin-bottom: 32px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+    }
+
+    .section-subtitle {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .grid-main {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.1fr);
+      gap: 24px;
+      align-items: flex-start;
+    }
+
+    .card {
+      background: rgba(15, 23, 42, 0.95);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+    }
+
+    .card + .card {
+      margin-top: 10px;
+    }
+
+    .card-title-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
+
+    .card-title {
+      font-size: 0.96rem;
+      font-weight: 600;
+    }
+
+    .card-subtitle {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .card-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .card-body {
+      font-size: 0.86rem;
+      color: #d1d5db;
+      margin-top: 4px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .pill {
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* COVER STORY TEXT */
+    .cover-story p {
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+      color: #e5e7eb;
+    }
+
+    .cover-story p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* RESUME TIMELINE */
+    .timeline {
+      border-left: 1px solid rgba(148, 163, 184, 0.4);
+      padding-left: 14px;
+      margin-left: 4px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 14px;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -15px;
+      top: 4px;
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+    }
+
+    .timeline-title {
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .timeline-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .timeline-text {
+      font-size: 0.82rem;
+      color: #d1d5db;
+    }
+
+    /* TAG FILTERS */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.78rem;
+    }
+
+    .filter-chip {
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      color: var(--muted);
+      background: rgba(15, 23, 42, 0.9);
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .filter-chip.active {
+      background: linear-gradient(135deg, var(--accent-soft), rgba(168, 85, 247, 0.15));
+      border-color: rgba(56, 189, 248, 0.8);
+      color: var(--text);
+    }
+
+    .item-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 10px;
+    }
+
+    /* CONTACT */
+    .contact-list {
+      list-style: none;
+      font-size: 0.86rem;
+    }
+
+    .contact-list li {
+      margin-bottom: 6px;
+    }
+
+    .contact-list span.label {
+      color: var(--muted);
+      min-width: 80px;
+      display: inline-block;
+    }
+
+    /* FOOTER */
+    footer {
+      margin-top: 32px;
+      font-size: 0.76rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: underline;
+      text-decoration-style: dotted;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 880px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-right {
+        order: -1;
+        margin-bottom: 6px;
+      }
+
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+      }
+
+      .grid-main {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .page {
+        padding-inline: 14px;
+      }
+
+      .card {
+        padding-inline: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER -->
+    <header>
+      <div class="brand">
+        <div class="brand-name">DIVYA PANDIT</div>
+        <div class="brand-role">Digital Transformation · BPM · Process Mining</div>
+      </div>
+      <nav>
+        <a href="#top" class="nav-link active">Cover</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#work" class="nav-link">Projects</a>
+        <a href="#journal" class="nav-link">Thoughts</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO / COVER STORY -->
+    <main id="top" class="hero">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          <span>Exploring AI-led business transformation & early alert mechanisms</span>
+        </div>
+
+        <h1 class="hero-title">
+          Strategic <span>Digital Transformation</span> & Process Intelligence Leader
+        </h1>
+
+        <p class="hero-tagline">
+          20+ years driving large-scale operational excellence across Finance, Procurement and Global Business
+          Services. I specialise in BPM, process mining and AI-led optimization to surface value, prevent leakage
+          and scale sustainable business outcomes.
+        </p>
+
+        <div class="hero-highlights">
+          <span>💠 <strong>$1.5B+</strong> business value unlocked</span>
+          <span>💠 <strong>150+ initiatives</strong> in automation & efficiency</span>
+          <span>💠 SAP S/4HANA · Ariba · Concur · Fieldglass</span>
+        </div>
+
+        <div class="hero-actions">
+          <button
+            class="btn btn-primary"
+            onclick="document.getElementById('resume').scrollIntoView({behavior:'smooth'})"
+          >
+            View Resume
+          </button>
+          <button
+            class="btn btn-ghost"
+            onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'})"
+          >
+            Explore Projects & Use-cases
+          </button>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div class="profile-card">
+          <div class="profile-avatar">
+            <!-- Replace with your photo if desired -->
+            <!-- <img src="divya.jpg" alt="Divya Pandit" style="width:100%;height:100%;object-fit:cover;"> -->
+            DP
+          </div>
+          <div class="profile-meta">
+            <div class="name">Divya Pandit</div>
+            <div class="role">Digital Transformation, BPM & Process Mining</div>
+            <div class="profile-tags">
+              <span class="tag-chip">AI for Early Alerts</span>
+              <span class="tag-chip">Process Intelligence</span>
+              <span class="tag-chip">Global Business Services</span>
+              <span class="tag-chip">SAP Ecosystem</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- MAIN GRID -->
+    <div class="grid-main">
+      <!-- LEFT COLUMN: COVER STORY + WORK -->
+      <div>
+        <!-- COVER STORY -->
+        <section id="cover-story">
+          <div class="section-header">
+            <h2 class="section-title">Cover Story</h2>
+            <p class="section-subtitle">Who I am beyond the bullet points</p>
+          </div>
+          <div class="card cover-story">
+            <p>
+              I help enterprises turn complex, fragmented processes into insight-led, resilient operations. My work
+              sits at the intersection of <strong>Digital Transformation, BPM, Process Mining and AI</strong> —
+              connecting strategy with execution and data with decisions.
+            </p>
+            <p>
+              Over the last two decades, I've led transformations across
+              <strong>Finance, Procurement and Shared Services / GBS</strong>, building Centres of Excellence,
+              governance frameworks and analytics foundations that scale. I enjoy working in ambiguity, translating
+              business pain points into structured roadmaps, and ensuring that every initiative is measurable in
+              terms of value, risk reduction or experience.
+            </p>
+            <p>
+              Currently, I am exploring <strong>AI-driven early alert mechanisms for revenue loss</strong> — combining
+              process mining, predictive signals and domain rules to pre-empt leakages before they show up in
+              financials. This site will gradually host my ideas, use-cases and learnings from that journey.
+            </p>
+          </div>
+        </section>
+
+        <!-- WORK: PROJECTS & USE CASES -->
+        <section id="work">
+          <div class="section-header">
+            <h2 class="section-title">Projects & Use-cases</h2>
+            <p class="section-subtitle">Case stories across AI, BPM, Process Mining & GBS</p>
+          </div>
+
+          <div class="card" style="margin-bottom: 10px;">
+            <div class="filter-row" data-filter-group="work">
+              <button class="filter-chip active" data-filter="all">All</button>
+              <button class="filter-chip" data-filter="ai">AI & Early Alerts</button>
+              <button class="filter-chip" data-filter="process-mining">Process Mining</button>
+              <button class="filter-chip" data-filter="bpm">BPM & Governance</button>
+              <button class="filter-chip" data-filter="gbs">GBS / Shared Services</button>
+            </div>
+          </div>
+
+          <div class="item-grid" id="work-items">
+            <!-- ITEM 1 -->
+            <article
+              class="card filter-item"
+              data-tags="ai,process-mining,gbs"
+            >
+              <div class="card-title-row">
+                <div>
+                  <h3 class="card-title">AI-driven Early Alert Mechanism for Revenue Leakage</h3>
+                  <p class="card-subtitle">Concept / Capstone · Cross-domain (Order-to-Cash, Billing, Collections)</p>
+                </div>
+                <div class="card-meta">2025 · In progress</div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Designing an AI-powered early warning system that continuously scans transactional and process data
+                  to detect patterns leading to <strong>revenue leakage</strong> — pricing errors, discount abuse,
+                  delayed billing, credit limit breaches, and disputes. The approach blends business rules, process
+                  mining signals and machine learning to prioritise alerts by value at risk.
+                </p>
+                <p>
+                  The goal is to move from reactive reconciliation to
+                  <strong>proactive prevention</strong>, embedding alerts into business workflows so commercial,
+                  finance and operations teams can intervene before leakage becomes visible in P&L.
+                </p>
+                <div class="pill-row">
+                  <span class="pill">AI & ML</span>
+                  <span class="pill">Process Mining</span>
+                  <span class="pill">Order-to-Cash</span>
+                  <span class="pill">Risk & Controls</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- ITEM 2 -->
+            <article
+              class="card filter-item"
+              data-tags="process-mining,gbs"
+            >
+              <div class="card-title-row">
+                <div>
+                  <h3 class="card-title">Global Process Mining CoE for Finance & Procurement</h3>
+                  <p class="card-subtitle">Enterprise-scale adoption · Multi-region GBS</p>
+                </div>
+                <div class="card-meta">Multi-year</div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Led the setup and scaling of a <strong>Process Mining Centre of Excellence</strong> across core
+                  Finance and Procurement processes. Defined operating model, governance, use-case funnel, and re-use
+                  standards to accelerate onboarding of new countries and business units.
+                </p>
+                <p>
+                  Enabled visibility into process variants, bottlenecks and compliance gaps, unlocking
+                  <strong>double-digit efficiency</strong> improvements and feeding insights into automation,
+                  standardisation and policy changes.
+                </p>
+                <div class="pill-row">
+                  <span class="pill">Process Mining</span>
+                  <span class="pill">P2P · O2C · R2R</span>
+                  <span class="pill">CoE Design</span>
+                  <span class="pill">Change Management</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- ITEM 3 -->
+            <article
+              class="card filter-item"
+              data-tags="bpm,gbs"
+            >
+              <div class="card-title-row">
+                <div>
+                  <h3 class="card-title">Enterprise BPM & Governance Framework</h3>
+                  <p class="card-subtitle">Process architecture & ownership model for GBS</p>
+                </div>
+                <div class="card-meta">Completed</div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Built a unified <strong>BPM framework</strong> that connected process documentation, risk & control
+                  libraries, KPIs and automation opportunities. Introduced structured ownership (global process owners,
+                  local variants), stage gates and value tracking.
+                </p>
+                <p>
+                  This became the backbone for <strong>continuous improvement and digital initiatives</strong> —
+                  ensuring new tools, bots and workflows were always anchored to a single-source-of-truth process map.
+                </p>
+                <div class="pill-row">
+                  <span class="pill">BPM</span>
+                  <span class="pill">Process Architecture</span>
+                  <span class="pill">Governance</span>
+                  <span class="pill">Risk & Controls</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- ITEM 4 (EXAMPLE PLACEHOLDER FOR FUTURE) -->
+            <article
+              class="card filter-item"
+              data-tags="ai"
+            >
+              <div class="card-title-row">
+                <div>
+                  <h3 class="card-title">[Future] AI Assistant for Operational Decision Support</h3>
+                  <p class="card-subtitle">Idea backlog · To be detailed</p>
+                </div>
+                <div class="card-meta">Backlog</div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Placeholder for a future use-case where an AI assistant surfaces contextual insights from process
+                  mining, tickets and KPIs to help managers decide <em>where to act today</em>. This card is here to
+                  show how easily you can add more items to this section over time.
+                </p>
+                <div class="pill-row">
+                  <span class="pill">Concept</span>
+                  <span class="pill">AI Copilot</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- JOURNAL / THOUGHTS -->
+        <section id="journal">
+          <div class="section-header">
+            <h2 class="section-title">Thoughts & Notes</h2>
+            <p class="section-subtitle">Short reflections on AI, work, skills & transformation</p>
+          </div>
+
+          <div class="card" style="margin-bottom: 10px;">
+            <div class="filter-row" data-filter-group="journal">
+              <button class="filter-chip active" data-filter="all">All</button>
+              <button class="filter-chip" data-filter="ai">AI & Future of Work</button>
+              <button class="filter-chip" data-filter="skills">Skills & Careers</button>
+              <button class="filter-chip" data-filter="transformation">Transformation Lessons</button>
+            </div>
+          </div>
+
+          <div class="item-grid" id="journal-items">
+            <article
+              class="card filter-item"
+              data-tags="ai,transformation"
+            >
+              <div class="card-title-row">
+                <div>
+                  <h3 class="card-title">From dashboards to decisions: why alerts matter</h3>
+                  <p class="card-subtitle">AI · Early alerts · Revenue protection</p>
+                </div>
+                <div class="card-meta">Note</div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Most organisations already have dashboards and reports. The real gap is
+                  <strong>timely, actionable alerts</strong> that reach the right person before an exception becomes
+                  a loss. Early alert systems demand clear ownership, thresholds, and a “last mile” process for
+                  remediation — not just good models.
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="card filter-item"
+              data-tags="skills"
+            >
+              <div class="card-title-row">
+                <div>
+                  <h3 class="card-title">The blended skill-set for modern process leaders</h3>
+                  <p class="card-subtitle">BPM · Data · Storytelling</p>
+                </div>
+                <div class="card-meta">Note</div>
+              </div>
+              <div class="card-body">
+                <p>
+                  The strongest process leaders combine <strong>domain depth</strong>, basic
+                  <strong>data literacy</strong> and the ability to <strong>tell a story</strong> that business
+                  stakeholders can act on. Tools will change. The ability to frame problems, ask better questions and
+                  influence decisions will not.
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="card filter-item"
+              data-tags="transformation"
+            >
+              <div class="card-title-row">
+                <div>
+                  <h3 class="card-title">Transformation as a portfolio, not a project</h3>
+                  <p class="card-subtitle">GBS · Value tracking</p>
+                </div>
+                <div class="card-meta">Note</div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Treating transformation as a one-time project underestimates the pace of change. Running it as a
+                  <strong>portfolio of bets</strong> with clear hypotheses, value cases and feedback loops helps
+                  organisations adjust quickly — and makes success easier to communicate to leadership.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN: RESUME + CONTACT -->
+      <aside>
+        <!-- RESUME SNAPSHOT -->
+        <section id="resume">
+          <div class="section-header">
+            <h2 class="section-title">Resume Snapshot</h2>
+            <p class="section-subtitle">Summary of roles, skills & education</p>
+          </div>
+          <div class="card">
+            <div class="card-title-row" style="margin-bottom: 8px;">
+              <div>
+                <h3 class="card-title">Professional Summary</h3>
+              </div>
+            </div>
+            <div class="card-body">
+              <p>
+                Strategic Digital Transformation, BPM and Process Mining leader with
+                <strong>20+ years of experience</strong> driving operational excellence across Finance, Procurement
+                and Global Business Services. Proven track record in building Centres of Excellence, scaling BPM
+                governance, and deploying process mining & AI automation at enterprise level.
+              </p>
+              <p style="margin-top: 6px;">
+                Delivered <strong>$1.5B+ in business value</strong> through 150+ initiatives in process efficiency,
+                automation and data-driven decision-making across SAP S/4HANA and SAP Cloud (Ariba, Concur,
+                Fieldglass) landscapes.
+              </p>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top: 10px;">
+            <h3 class="card-title" style="margin-bottom: 8px;">Experience Highlights</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-title">Head / Director – Digital Transformation & Process Excellence</div>
+                <div class="timeline-meta">Global Business Services · Multi-region</div>
+                <p class="timeline-text">
+                  Led digital & process strategy across Finance and Procurement, combining BPM, process mining and
+                  automation to deliver measurable value and improved stakeholder experience.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-title">BPM & Process Mining Leader</div>
+                <div class="timeline-meta">Enterprise Technology & Operations</div>
+                <p class="timeline-text">
+                  Established governance, frameworks and operating models for process mining and continuous
+                  improvement in a complex, SAP-centric environment.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-title">Finance / Shared Services Transformation Manager</div>
+                <div class="timeline-meta">Global / Regional GBS Roles</div>
+                <p class="timeline-text">
+                  Delivered migrations, standardisation and automation programmes while managing multi-country
+                  stakeholders and change.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- SKILLS -->
+          <div class="card" style="margin-top: 10px;">
+            <h3 class="card-title" style="margin-bottom: 6px;">Skills & Focus Areas</h3>
+            <div class="pill-row">
+              <span class="pill">Digital Transformation Strategy</span>
+              <span class="pill">BPM & Process Architecture</span>
+              <span class="pill">Process Mining & Insights</span>
+              <span class="pill">AI & Automation Use-cases</span>
+              <span class="pill">SAP S/4HANA · Ariba · Concur · Fieldglass</span>
+              <span class="pill">GBS / Shared Services</span>
+              <span class="pill">Change & Stakeholder Management</span>
+              <span class="pill">Value Realisation & KPIs</span>
+            </div>
+          </div>
+
+          <!-- EDUCATION -->
+          <div class="card" style="margin-top: 10px;">
+            <h3 class="card-title" style="margin-bottom: 6px;">Education & Learning</h3>
+            <p class="card-body">
+              Degree(s) and certifications can be listed here — for example, MBA / Masters, professional certifications
+              in project management, process mining tools, or AI / analytics programmes. You can expand this section
+              easily as needed.
+            </p>
+          </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+          <div class="section-header" style="margin-top: 18px;">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-subtitle">Best ways to reach me</p>
+          </div>
+          <div class="card">
+            <ul class="contact-list">
+              <li>
+                <span class="label">Email</span>
+                <a href="mailto:your.email@example.com">your.email@example.com</a>
+              </li>
+              <li>
+                <span class="label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">
+                  linkedin.com/in/your-profile
+                </a>
+              </li>
+              <li>
+                <span class="label">Location</span>
+                India (open to global / hybrid opportunities)
+              </li>
+              <li>
+                <span class="label">Resume</span>
+                <a href="Divya_Pandit_Resume.pdf" target="_blank" rel="noopener">
+                  Download PDF
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      © <span id="year"></span> Divya Pandit · Built as a living profile for digital transformation, BPM & AI work.
+    </footer>
+  </div>
+
+  <script>
+    // Footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Smooth scroll + active nav highlight
+    const navLinks = document.querySelectorAll(".nav-link");
+    navLinks.forEach((link) => {
+      link.addEventListener("click", (e) => {
+        e.preventDefault();
+        const targetId = link.getAttribute("href").substring(1);
+        const target = document.getElementById(targetId);
+        if (target) {
+          target.scrollIntoView({ behavior: "smooth" });
+        }
+      });
+    });
+
+    // Simple intersection observer to highlight nav based on scroll
+    const sections = ["top", "resume", "work", "journal", "contact"].map((id) =>
+      document.getElementById(id)
+    );
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            navLinks.forEach((link) => {
+              link.classList.toggle(
+                "active",
+                link.getAttribute("href") === "#" + id
+              );
+            });
+          }
+        });
+      },
+      { threshold: 0.4 }
+    );
+
+    sections.forEach((sec) => sec && observer.observe(sec));
+
+    // Tag filters for work & journal
+    function setupFilters(groupName, containerId) {
+      const filterGroup = document.querySelector(
+        `[data-filter-group="${groupName}"]`
+      );
+      if (!filterGroup) return;
+
+      const buttons = filterGroup.querySelectorAll(".filter-chip");
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      const items = container.querySelectorAll(".filter-item");
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const filter = btn.getAttribute("data-filter");
+          buttons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+
+          items.forEach((item) => {
+            const tags = (item.getAttribute("data-tags") || "").split(",");
+            const trimmed = tags.map((t) => t.trim().toLowerCase());
+            if (filter === "all" || trimmed.includes(filter)) {
+              item.style.display = "";
+            } else {
+              item.style.display = "none";
+            }
+          });
+        });
+      });
+    }
+
+    setupFilters("work", "work-items");
+    setupFilters("journal", "journal-items");
+  </script>
+</body>
+</html>
